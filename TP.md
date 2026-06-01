@@ -70,7 +70,7 @@ docker compose version
 
 # Parcours B : VM Ubuntu 24.04
 
-1. Ouvrez **VMware ** .
+1. Ouvrez VMware.
 
 2. Ouvrez la VM Ubuntu fournie.
 
